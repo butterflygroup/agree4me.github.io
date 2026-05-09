@@ -62,8 +62,15 @@ configuration is required.
 
 Both are pinned to a major version via jsDelivr.
 
-## Privacy
+## Sharing and privacy
 
 Everything happens in your browser. Nothing is sent to a server. The share
 link encodes only the text fields you typed into the URL fragment (`#d=...`),
 which is never sent to a server by the browser.
+
+That last bit has a nice side effect: when someone pastes an agree4me share
+link into Slack, iMessage, Discord, or X, the social-card scraper only sees
+the bare URL (`https://agree4me.github.io/`) and gets the generic site
+preview — the brand wordmark, tagline, and a checkmark — never the contents
+of the agreement. The unfurl is intentionally generic; your typed text and
+signature stay in your browser.

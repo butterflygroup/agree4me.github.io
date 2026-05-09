@@ -1,0 +1,23 @@
+{
+  "name": "agree4me — Belief Agreement Generator",
+  "short_name": "agree4me",
+  "description": "Write down what you like, what you don't, and what you agree to. Free, private, and printable.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f6f7fb",
+  "theme_color": "#397cff",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
